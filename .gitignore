@@ -40,3 +40,9 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# Restore backups and generated build files
+_restore_backup_*
+*.FCBak
+place_footprints.log
+/fab.zip
